@@ -19,6 +19,7 @@ npm install     # instala as dependências
 npm run dev     # servidor de desenvolvimento (next dev)
 npm run build   # build de produção (next build)
 npm run start   # sobe o build de produção (next start)
+npm test        # faz o build, sobe o servidor, roda os testes com o Vitest e desliga o servidor
 npm run lint    # verifica o código com o ESLint (eslint .)
 npm run format  # formata os arquivos com o Prettier (prettier --write .)
 npm run format:check  # confere a formatação sem alterar os arquivos (prettier --check .)
